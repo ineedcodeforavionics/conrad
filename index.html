@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BRS Aerospace | Kestrel</title>
-<meta name="description" content="Kestrel: a $344 software-stabilized flying wing drone for search and rescue, built by BRS Aerospace.">
+<meta name="description" content="Kestrel: a low-cost, software-stabilized flying wing drone for search and rescue, built by BRS Aerospace.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
@@ -174,24 +174,10 @@
 <section id="mission" class="block">
   <div class="wrap reveal">
     <span class="label">The Problem</span>
-    <h2>Modern UAVs are too expensive and too inefficient</h2>
+    <h2>Rescue teams can't afford eyes in the sky</h2>
     <p class="lead">Search and rescue teams with limited funding need a camera in the air, but long-range fixed-wing drones are priced out of their reach. The low-cost flying wings they can afford stay stable with tail fins and reflexed airfoils, which cost lift and add drag.</p>
-    <div class="btns">
-      <a href="#sar" class="btn red">Explore</a>
-      <a href="#video" class="btn">Watch Video</a>
-    </div>
-  </div>
-  <div class="scroll-cue"></div>
-</header>
-
-<!-- MISSION / PROBLEM -->
-<section id="mission" class="block">
-  <div class="wrap reveal">
-    <span class="label">The Problem</span>
-    <h2>Modern UAVs are too expensive and too inefficient</h2>
-    <p class="lead">Small drones used for mapping, farming and environmental monitoring run out of battery quickly. Today's low-cost flying wings stay stable with tail fins and reflexed airfoils, which cost lift, add drag and cut flight time for users who can't afford expensive long-range platforms.</p>
     <div class="stats">
-      <div class="stat"><div class="num"><em>$</em>10K</div><p>Launch price of a fixed-wing mapping drone sold as the cost-effective option, the senseFly eBee Geo, in 2021. Kestrel's parts cost $344. <a href="https://dronexl.co/2021/02/02/ebee-geo-drone-sensefly/">DroneXL</a></p></div>
+      <div class="stat"><div class="num"><em>$</em>10K</div><p>Launch price of a fixed-wing mapping drone sold as the cost-effective option, the senseFly eBee Geo, in 2021. The planned Kestrel SAR, with thermal and daylight cameras and a video link, is estimated at about $630 in parts. <a href="https://dronexl.co/2021/02/02/ebee-geo-drone-sensefly/">DroneXL</a></p></div>
       <div class="stat"><div class="num"><em>$</em>4.3M</div><p>What the U.S. Coast Guard announced it would spend on 125 short-range drones. <a href="https://www.news.uscg.mil/Press-Releases/Article/4314137/coast-guard-to-invest-350-million-in-robotics-and-autonomous-systems/">U.S. Coast Guard</a></p></div>
       <div class="stat"><div class="num">120<em>+</em></div><p>Lives saved or assisted in search and rescue cases supported by Coast Guard medium-range drones. <a href="https://www.dcms.uscg.mil/Our-Organization/Assistant-Commandant-for-Acquisitions-CG-9/Programs/Robotics-and-Autonomous-Systems/Air/">U.S. Coast Guard</a></p></div>
     </div>
@@ -212,22 +198,26 @@
   <div class="wrap">
     <div class="split reveal">
       <div>
-        <span class="label">Search &amp; Rescue</span>
+        <span class="label">Search &amp; Rescue · Concept</span>
         <h2>Kestrel SAR</h2>
-        <p class="lead">The search and rescue version of Kestrel carries a nose-mounted camera in a high-visibility red fuselage. It flies autonomous search routes on the same wing, autopilot and low-cost parts as the research aircraft.</p>
+        <p class="lead">Kestrel SAR is our planned search and rescue version. It would pair a thermal camera, which spots people by body heat, with a low-cost daylight FPV camera, sending live video to the search team from a high-visibility red fuselage. It would fly autonomous search routes on the same wing, autopilot and low-cost parts as the research aircraft. The test aircraft flew without a payload; the cameras and video link have not yet been installed or flown.</p>
       </div>
       <table class="specs">
         <tr><td>Mission</td><td>Search and rescue</td></tr>
-        <tr><td>Payload</td><td>Nose-mounted camera</td></tr>
+        <tr><td>Status</td><td>Concept, not yet flown</td></tr>
+        <tr><td>Planned payload</td><td>256×192 thermal camera + daylight FPV camera</td></tr>
+        <tr><td>Video link</td><td>5.8 GHz analog, 800 mW, with camera switcher</td></tr>
+        <tr><td>Estimated parts cost</td><td>About $630 ($344 airframe + $239 cameras + $47 video link)</td></tr>
+        <tr><td>Max takeoff weight</td><td>~1450 g (design limit)</td></tr>
         <tr><td>Fuselage</td><td>High-visibility red</td></tr>
         <tr><td>Endurance</td><td>[Flight time]</td></tr>
         <tr><td>Search range</td><td>[Range]</td></tr>
       </table>
     </div>
     <div class="steps reveal">
-      <div class="step"><div class="n">01</div><h3>Affordable to field</h3><p>The research aircraft uses $344 in parts, built from 3D-printed and CNC-cut foam with hobby-grade electronics.</p></div>
-      <div class="step"><div class="n">02</div><h3>Tuned for the search</h3><p>Our testing recommends a static margin between 0% and +3% for search and rescue, where the aircraft holds its attitude and track with far less control effort.</p></div>
-      <div class="step"><div class="n">03</div><h3>Ready to launch</h3><p>FAA-registered with Remote ID. A bungee launch means nobody hand-launches next to a live propeller.</p></div>
+      <div class="step"><div class="n">01</div><h3>Affordable to field</h3><p>An estimated $630 in parts with both cameras and the video link: a $344 airframe built from 3D-printed and CNC-cut foam with hobby-grade electronics.</p></div>
+      <div class="step"><div class="n">02</div><h3>Tuned for the search</h3><p>Our testing on the unloaded aircraft recommends a static margin between 0% and +3% for search and rescue, where it held attitude and track with about two-thirds less elevator activity than at +6%.</p></div>
+      <div class="step"><div class="n">03</div><h3>Ready to launch</h3><p>The test aircraft is FAA-registered with Remote ID. A bungee launch means nobody hand-launches next to a live propeller.</p></div>
     </div>
   </div>
 </section>
@@ -242,7 +232,8 @@
         <p class="lead">Kestrel is a tailless flying wing with an efficient, non-reflexed airfoil. An open-source ArduPilot autopilot supplies pitch stability through independent, high-rate control surfaces. It is built from 3D-printed and CNC-cut foam parts with hobby-grade electronics.</p>
       </div>
       <table class="specs">
-        <tr><td>Mass</td><td>1260 g</td></tr>
+        <tr><td>Airframe mass</td><td>1260 g</td></tr>
+        <tr><td>Max takeoff weight</td><td>~1450 g design limit, for a future payload</td></tr>
         <tr><td>Wingspan</td><td>1.81 m</td></tr>
         <tr><td>Airfoil</td><td>SD8020 (symmetric)</td></tr>
         <tr><td>Autopilot</td><td>ArduPilot</td></tr>
@@ -251,7 +242,7 @@
         <tr><td>Structure</td><td>CNC foam wings, carbon spars, 3D-printed fuselage</td></tr>
         <tr><td>Launch</td><td>Bungee</td></tr>
         <tr><td>Compliance</td><td>FAA-registered, Remote ID</td></tr>
-        <tr><td>Parts cost</td><td>$344</td></tr>
+        <tr><td>Airframe parts cost</td><td>$344 (without camera)</td></tr>
       </table>
     </div>
 
@@ -277,7 +268,7 @@
     <div class="stats">
       <div class="stat"><div class="num">65–72<em>%</em></div><p>Less elevator activity at neutral stability than at +6%, in turbulence</p></div>
       <div class="stat"><div class="num">16–18<em>%</em></div><p>Lower roll error at neutral stability than at +6%, in turbulence</p></div>
-      <div class="stat"><div class="num"><em>$</em>344</div><p>Parts cost of the complete aircraft</p></div>
+      <div class="stat"><div class="num"><em>$</em>344</div><p>Parts cost of the airframe, not including the camera payload</p></div>
     </div>
   </div>
 </section>
@@ -289,16 +280,16 @@
       <div>
         <span class="label">Impact</span>
         <h2>A camera in the air for rescue teams on tight budgets</h2>
-        <p class="lead">Kestrel is built for organizations with limited funding that rely on cameras in the air, such as search and rescue teams. The first customers are school drone and aerospace clubs, RC flying clubs, and local farmers and conservation groups who need low-cost mapping and monitoring.</p>
+        <p class="lead">Kestrel is built for search and rescue organizations with limited funding, such as volunteer SAR teams and local fire and rescue departments. School drone and aerospace clubs and RC flying clubs will be early testers who help refine the kit.</p>
       </div>
       <table class="specs">
-        <tr><td>Customer</td><td>Low-budget search and rescue and camera-based operators</td></tr>
-        <tr><td>Early adopters</td><td>Drone clubs, RC clubs, farmers, conservation groups</td></tr>
+        <tr><td>Customer</td><td>Volunteer SAR teams, fire and rescue departments</td></tr>
+        <tr><td>Early testers</td><td>School drone clubs, RC flying clubs</td></tr>
         <tr><td>Market</td><td>$44.4B civil drone market in 2026, projected $83.0B by 2035</td></tr>
         <tr><td>Price</td><td>[$X]</td></tr>
         <tr><td>Sales</td><td>Direct online and drone marketplaces</td></tr>
         <tr><td>Revenue</td><td>Aircraft, replacement parts, software</td></tr>
-        <tr><td>Next milestone</td><td>Shearwater, the next generation of innovation</td></tr>
+        <tr><td>Next milestone</td><td>Shearwater: a blended-wing-body version with wingtip motors, designed for higher efficiency</td></tr>
       </table>
     </div>
   </div>
