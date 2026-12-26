@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BRS Aerospace | Kestrel</title>
-<meta name="description" content="Kestrel: a low-cost, software-stabilized flying wing drone, starting with search and rescue. Built by BRS Aerospace.">
+<meta name="description" content="Kestrel: a low-cost, software-stabilized flying wing for search and rescue, by BRS Aerospace.">
 <meta property="og:title" content="BRS Aerospace | Kestrel">
-<meta property="og:description" content="A low-cost, software-stabilized flying wing, starting with search and rescue.">
+<meta property="og:description" content="A low-cost flying wing for search and rescue.">
 <meta property="og:image" content="https://www.brsaero.com/images/hero.jpg">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000'/%3E%3Cpath d='M32 16 60 44 32 34 4 44z' fill='%23e10600'/%3E%3C/svg%3E">
@@ -95,6 +95,7 @@
   .stat .num em { color: var(--red); font-style: normal; }
   .stat p { color: var(--muted); margin-top: 12px; font-size: .95rem; }
   .stat p a { text-decoration: underline; }
+  .stats + .note, .specs + .note { margin-top: 28px; }
 
   /* SPECS TABLE */
   .split { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
@@ -214,10 +215,9 @@
     <button class="menu" aria-expanded="false" aria-controls="menu">Menu</button>
     <ul id="menu">
       <li><a href="#mission">Mission</a></li>
-      <li><a href="#sar">Search &amp; Rescue</a></li>
+      <li><a href="#sar">Kestrel SAR</a></li>
       <li><a href="#technology">Technology</a></li>
       <li><a href="#research">Proof</a></li>
-      <li><a href="#market">Market</a></li>
       <li><a href="#impact">Business</a></li>
       <li><a href="#team">Team</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -225,13 +225,12 @@
   </div>
 </nav>
 
-<!-- HERO: full-screen render (images/hero.jpg) -->
 <header class="full hero">
   <div class="bg" role="img" aria-label="Render of the Kestrel flying wing on a dark background"></div>
   <div class="wrap reveal">
     <span class="label">Conrad Challenge 2026–2027</span>
     <h1>Kestrel</h1>
-    <p>A low-cost, software-stabilized flying wing for all applications.</p>
+    <p>A low-cost flying wing for search and rescue. Designed for 1.5 hours in the air at $1,250.</p>
     <div class="btns">
       <a href="#sar" class="btn red">Explore</a>
       <a href="#research" class="btn" id="hero2">See the Proof</a>
@@ -240,73 +239,68 @@
   <div class="scroll-cue"></div>
 </header>
 
-<!-- MISSION / PROBLEM -->
+<!-- PROBLEM -->
 <section id="mission" class="block">
   <div class="wrap reveal">
     <span class="label">The Problem</span>
-    <h2>Long-range drones are out of reach for the teams that need them</h2>
-    <p class="lead">Search and rescue teams, surveyors, farmers and conservation groups all need a camera in the air, but long-range fixed-wing drones are priced out of reach for small operators. The low-cost flying wings they can afford stay stable with tail fins and reflexed airfoils, which cost lift and add drag.</p>
+    <h2>Rescue teams need more time in the air for less money</h2>
+    <p class="lead">Volunteer rescue teams pay for much of their own gear. The thermal drones sold to them cost thousands of dollars and fly for under an hour.</p>
     <div class="stats">
-      <div class="stat"><div class="num"><em>$</em>10K</div><p>Launch price of a fixed-wing mapping drone sold as the cost-effective option, the senseFly eBee Geo, in 2021. The planned Kestrel SAR, with thermal and daylight cameras, a video link and a Li-ion battery, is estimated at about $690 in parts. <a href="https://dronexl.co/2021/02/02/ebee-geo-drone-sensefly/">DroneXL</a></p></div>
-      <div class="stat"><div class="num">3,600<em>+</em></div><p>Search and rescue incidents a year in Colorado alone, answered by about 2,800 unpaid volunteers. <a href="https://www.denvergazette.com/?p=68533">Denver Gazette, 2022</a></p></div>
-      <div class="stat"><div class="num"><em>$</em>1,587</div><p>What each of those volunteers pays out of pocket every year for gear, gas and training. <a href="https://www.denvergazette.com/?p=68533">Denver Gazette, 2022</a></p></div>
+      <div class="stat"><div class="num">3,600<em>+</em></div><p>Search and rescue incidents a year in Colorado alone</p></div>
+      <div class="stat"><div class="num">2,800</div><p>Unpaid volunteers who answer them</p></div>
+      <div class="stat"><div class="num"><em>$</em>1,587</div><p>What each volunteer spends a year on gear, gas and training</p></div>
     </div>
+    <p class="note">Denver Gazette, 2022. <a href="sources.html">All sources</a></p>
   </div>
 </section>
 
-<!-- STORY: mission, vision, values. Put these in your own words. -->
+<!-- STORY: put these in your own words -->
 <section id="story" class="block">
   <div class="wrap reveal">
     <span class="label">Our Story</span>
     <h2>Eight versions in, we had an aircraft worth sharing</h2>
-    <p class="lead">Kestrel began as a research question: could a cheap autopilot do the job of a tail? Eight design iterations later we had a flying wing built from $344 in parts, and the data to show how it behaves. The teams who need an aircraft like this most are often the ones paying for their own gear.</p>
-    <!-- ADD: one or two sentences on how the team met and why this matters to you personally -->
+    <p class="lead">Kestrel began as a research question: could a cheap autopilot do the job of a tail? Eight designs later, we had a flying wing built from $344 in parts and the data to show how it behaves.</p>
     <div class="trio">
-      <div><h3>Mission</h3><p>Put a long-endurance aircraft within reach of teams that cannot afford one today.</p></div>
-      <div><h3>Vision</h3><p>Every volunteer rescue team can put a camera in the air within its own budget.</p></div>
-      <div><h3>Values</h3><p>Test before we claim. Publish what we find. Design for repair with parts anyone can buy.</p></div>
+      <div><h3>Mission</h3><p>Give volunteer rescue teams an aircraft they can afford.</p></div>
+      <div><h3>Vision</h3><p>Every rescue team has a camera in the air.</p></div>
+      <div><h3>Values</h3><p>Test before we claim. Publish what we find. Build with parts anyone can buy.</p></div>
     </div>
   </div>
 </section>
 
-<!-- FULL-SCREEN SAR PHOTO -->
+<!-- FULL-SCREEN SAR RENDER -->
 <section id="sar" class="full sar">
   <div class="bg" role="img" aria-label="Render of the red Kestrel SAR flying over open fields"></div>
   <div class="wrap reveal">
     <span class="label">The Solution</span>
-    <h2>A software-stabilized flying wing built for any mission</h2>
+    <h2>A software-stabilized flying wing built for search and rescue</h2>
   </div>
   <p class="tagline">Concept render</p>
 </section>
 
-<!-- SEARCH AND RESCUE -->
+<!-- KESTREL SAR -->
 <section class="block">
   <div class="wrap">
     <div class="split reveal">
       <div>
-        <span class="label">First Application · Concept</span>
+        <span class="label">Concept</span>
         <h2>Kestrel SAR</h2>
-        <p class="lead">Search and rescue is the first mission we are building Kestrel for. Kestrel SAR would pair a thermal camera, which spots people by body heat, with a low-cost daylight FPV camera, sending live video to the search team from a high-visibility red fuselage. It would fly autonomous search routes on the same wing, autopilot and low-cost parts as the research aircraft, with a higher-capacity Li-ion battery for longer searches. The test aircraft flew without a payload; the cameras and video link have not yet been installed or flown.</p>
+        <p class="lead">The research aircraft is built and has flown. Kestrel SAR is the next step: the same airframe with a thermal camera, a daylight camera, a live video link and a larger battery. It has not been built yet.</p>
       </div>
       <table class="specs">
-        <tr><td>Mission</td><td>Search and rescue</td></tr>
-        <tr><td>Status</td><td>Concept, not yet flown</td></tr>
-        <tr><td>Planned payload</td><td>256×192 thermal camera + daylight FPV camera</td></tr>
-        <tr><td>Video link</td><td>5.8 GHz analog, 800 mW, with camera switcher</td></tr>
-        <tr><td>Battery</td><td>3S2P 21700 Li-ion, ~108 Wh (planned)</td></tr>
-        <tr><td>Estimated parts cost</td><td>About $690 ($344 airframe + $239 cameras + $47 video link + ~$60 Li-ion upgrade). Excludes ground video receiver and RC transmitter</td></tr>
-        <tr><td>Max takeoff weight</td><td>~1450 g (design limit)</td></tr>
-        <tr><td>Fuselage</td><td>High-visibility red</td></tr>
-        <tr><td>Endurance</td><td>~1.5–2 h (estimate)</td></tr>
-        <tr><td>Max range</td><td>~90–120 km in still air (estimate)</td></tr>
-        <tr><td>Operating radius</td><td>~1 km, set by the video link and line of sight</td></tr>
+        <tr><td>Cameras</td><td>256×192 thermal + daylight FPV</td></tr>
+        <tr><td>Video link</td><td>5.8 GHz analog, about 1 km</td></tr>
+        <tr><td>Battery</td><td>3S2P Li-ion, ~108 Wh</td></tr>
+        <tr><td>Flight time</td><td>~1.5–2 h (estimate)</td></tr>
+        <tr><td>Max takeoff weight</td><td>~1450 g</td></tr>
       </table>
     </div>
     <div class="steps reveal">
-      <div class="step"><div class="n">01</div><h3>Affordable to field</h3><p>An estimated $690 in parts with both cameras, the video link and a Li-ion battery: a $344 airframe built from 3D-printed and CNC-cut foam with hobby-grade electronics.</p></div>
-      <div class="step"><div class="n">02</div><h3>Tuned for the search</h3><p>Our testing on the unloaded aircraft recommends a static margin between 0% and +3% for search and rescue, where it held attitude and track with about two-thirds less elevator activity than at +6%.</p></div>
-      <div class="step"><div class="n">03</div><h3>Ready to launch</h3><p>The test aircraft is FAA-registered with Remote ID. A bungee launch means nobody hand-launches next to a live propeller.</p></div>
+      <div class="step"><div class="n">01</div><h3>Longer searches</h3><p>A fixed wing needs less power than a multirotor to stay up, so one battery lasts longer.</p></div>
+      <div class="step"><div class="n">02</div><h3>Steady in rough air</h3><p>Our tests found a balance setting where the autopilot works less and holds attitude better.</p></div>
+      <div class="step"><div class="n">03</div><h3>Safe to launch</h3><p>A bungee rail means nobody hand-launches next to a spinning propeller.</p></div>
     </div>
+    <p class="note reveal" style="margin-top:40px"><strong style="color:var(--text);font-weight:500">Flying it legally.</strong> Volunteer teams fly under FAA Part 107: a certified remote pilot, a registered aircraft, and the aircraft kept within sight. Kestrel carries Remote ID. Its video link needs an amateur radio license.</p>
   </div>
 </section>
 
@@ -316,24 +310,17 @@
     <div class="split reveal">
       <div>
         <span class="label">Technology</span>
-        <h2>An artificially stable flying wing</h2>
-        <p class="lead">Kestrel is a tailless flying wing with an efficient, non-reflexed airfoil. An open-source ArduPilot autopilot supplies pitch stability through independent, high-rate control surfaces. It is built from 3D-printed and CNC-cut foam parts with hobby-grade electronics.</p>
+        <h2>Software does the job of a tail</h2>
+        <p class="lead">Kestrel is a tailless flying wing. Most flying wings rely on wing shape and fins for stability. Kestrel uses an open-source autopilot, with separate control surfaces for pitch, roll and yaw.</p>
       </div>
       <table class="specs">
-        <tr><td>Airframe mass</td><td>1260 g</td></tr>
-        <tr><td>Max takeoff weight</td><td>~1450 g design limit, for a future payload</td></tr>
         <tr><td>Wingspan</td><td>1.81 m</td></tr>
-        <tr><td>Airfoil</td><td>SD8020 (symmetric)</td></tr>
-        <tr><td>Autopilot</td><td>ArduPilot</td></tr>
+        <tr><td>Airframe mass</td><td>1260 g</td></tr>
         <tr><td>Cruise speed</td><td>17 m/s</td></tr>
-        <tr><td>Static margin tested</td><td>+6% to −3%</td></tr>
-        <tr><td>Structure</td><td>CNC foam wings, carbon spars, 3D-printed fuselage</td></tr>
-        <tr><td>Launch</td><td>Bungee</td></tr>
-        <tr><td>Compliance</td><td>FAA-registered, Remote ID</td></tr>
-        <tr><td>Airframe parts cost</td><td>$344 (without camera)</td></tr>
+        <tr><td>Autopilot</td><td>ArduPilot</td></tr>
+        <tr><td>Structure</td><td>CNC-cut foam, carbon spars, 3D-printed body</td></tr>
       </table>
     </div>
-
     <div class="reveal">
       <div class="model">
         <img src="images/model.jpg" width="1100" height="440" alt="Render of Kestrel with six numbered features">
@@ -345,153 +332,102 @@
         <span class="pin" style="left:47.5%;top:28%">6</span>
       </div>
       <ol class="callouts">
-        <li><strong>Non-reflexed wing</strong>Shaped for low drag, because software handles stability.</li>
-        <li><strong>Separate elevators and ailerons</strong>Pitch and roll are controlled independently, so the autopilot can react to each one directly.</li>
-        <li><strong>Split drag rudders</strong>Steer in yaw without a vertical tail.</li>
-        <li><strong>Sliding battery tray</strong>Moves the balance point without adding weight.</li>
-        <li><strong>Airspeed probe and GPS</strong>Give the autopilot what it needs to fly a route by itself.</li>
-        <li><strong>Rear motor</strong>Leaves the wing in clean air and the nose free for cameras.</li>
+        <li><strong>Symmetric wing</strong>No built-in stability. The autopilot provides it.</li>
+        <li><strong>Elevators and ailerons</strong>Separate surfaces for pitch and roll.</li>
+        <li><strong>Drag rudders</strong>Steer without a vertical tail.</li>
+        <li><strong>Sliding battery tray</strong>Sets the balance point without adding weight.</li>
+        <li><strong>Airspeed probe and GPS</strong>Let the autopilot fly a route.</li>
+        <li><strong>Rear motor</strong>Keeps the nose clear for cameras.</li>
       </ol>
-      <p class="note">CAD render of the research aircraft, shown without a payload.</p>
+      <p class="note">CAD render of the research aircraft.</p>
     </div>
-
-    <div class="steps reveal">
-      <div class="step"><div class="n">01</div><h3>Efficient wing</h3><p>A non-reflexed airfoil is chosen for lift and low drag, not for built-in stability.</p></div>
-      <div class="step"><div class="n">02</div><h3>Software stability</h3><p>The autopilot holds pitch using separate elevators, ailerons and drag rudders, each on its own channel.</p></div>
-      <div class="step"><div class="n">03</div><h3>Tested and tuned</h3><p>Every flight logs energy use, control effort and path tracking. The results set the default tuning for the kit.</p></div>
-    </div>
-
-    <!-- VIDEO: put the part of your YouTube link after watch?v= in VIDEO_ID near the bottom of this file. The player stays hidden until then. -->
+    <!-- VIDEO: put your YouTube ID in VIDEO_ID near the bottom of this file. The player stays hidden until then. -->
     <div id="video" class="video" hidden></div>
   </div>
 </section>
 
-<!-- RESEARCH -->
+<!-- PROOF -->
 <section id="research" class="block">
   <div class="wrap reveal">
     <span class="label">Proof of Concept</span>
     <h2>170 simulated flights across four stability settings</h2>
-    <p class="lead">We flew Kestrel's real flight controller in a hardware-in-the-loop simulator at four static margins, from +6% to −3%, and four turbulence levels from calm to severe. Moving from +6% to neutral stability cut elevator activity by about two-thirds in turbulence, with no detectable loss in path tracking or efficiency. A margin between 0% and +3% is recommended for mapping and search and rescue.</p>
+    <p class="lead">We ran Kestrel's real flight controller in a simulator, at four balance settings and four turbulence levels. Near-neutral balance gave steadier control. Energy use did not change.</p>
     <div class="stats">
-      <div class="stat"><div class="num">65–72<em>%</em></div><p>Less elevator activity at neutral stability than at +6%, in turbulence</p></div>
-      <div class="stat"><div class="num">16–18<em>%</em></div><p>Lower roll error at neutral stability than at +6%, in turbulence</p></div>
-      <div class="stat"><div class="num"><em>$</em>344</div><p>Parts cost of the airframe, not including the camera payload</p></div>
+      <div class="stat"><div class="num">65–72<em>%</em></div><p>Less elevator activity at neutral balance than at +6%</p></div>
+      <div class="stat"><div class="num">25–37<em>%</em></div><p>Lower pitch error at +3% than at any other setting</p></div>
+      <div class="stat"><div class="num">16–18<em>%</em></div><p>Lower roll error at neutral than at +6%</p></div>
+    </div>
+    <p class="note">All measured in simulated turbulence.</p>
+
+    <div class="bars" role="img" aria-label="Elevator activity in severe turbulence, in degrees RMS: 0.43 at minus 3 percent, 0.19 at 0 percent, 0.49 at plus 3 percent, 0.67 at plus 6 percent">
+      <h3>Elevator activity in severe turbulence (degrees, lower is better)</h3>
+      <div class="bar"><span>−3%</span><div><i style="width:54%"></i><b>0.43</b></div></div>
+      <div class="bar best"><span>0% (neutral)</span><div><i style="width:24%"></i><b>0.19</b></div></div>
+      <div class="bar"><span>+3%</span><div><i style="width:61%"></i><b>0.49</b></div></div>
+      <div class="bar"><span>+6%</span><div><i style="width:84%"></i><b>0.67</b></div></div>
     </div>
 
     <h3 class="sub">Built and launched</h3>
     <div class="shots">
-      <figure class="wide"><img src="images/aircraft.jpg" width="1800" height="1400" loading="lazy" alt="The finished research aircraft with foam wings, 3D-printed body and yellow drag rudders"><figcaption>The finished research aircraft. A real photo with the background removed.</figcaption></figure>
-      <figure><img src="images/cnc.jpg" loading="lazy" alt="A foam wing half being milled on a CNC machine, with channels for the spar and servo wiring"><figcaption>Milling a wing half from foam, with channels for the carbon spar and servos</figcaption></figure>
-      <figure><img src="images/setup.jpg" loading="lazy" alt="The aircraft on its wooden launch rails on a grass field"><figcaption>Initial testing: on the launch rails with the vertical stabilizer fitted</figcaption></figure>
+      <figure class="wide"><img src="images/aircraft.jpg" width="1800" height="1400" loading="lazy" alt="The finished research aircraft with foam wings, 3D-printed body and yellow drag rudders"><figcaption>The research aircraft. A real photo with the background removed.</figcaption></figure>
+      <figure><img src="images/cnc.jpg" loading="lazy" alt="A foam wing half being milled on a CNC machine"><figcaption>Milling a wing half from foam</figcaption></figure>
+      <figure><img src="images/setup.jpg" loading="lazy" alt="The aircraft on its wooden launch rails on a grass field"><figcaption>Initial testing: on the launch rails</figcaption></figure>
       <figure><img src="images/rail.jpg" loading="lazy" alt="The aircraft just past the end of the launch rails"><figcaption>Initial testing: leaving the rails</figcaption></figure>
       <figure><img src="images/launch.jpg" loading="lazy" alt="The aircraft in the air during a bungee launch, with the yellow tow line below it"><figcaption>Initial testing: airborne on the bungee line</figcaption></figure>
     </div>
     <p class="note">Flight photos are from initial testing with a removable vertical stabilizer, used while tuning the autopilot. The final design has no vertical tail.</p>
 
-    <div class="bars" role="img" aria-label="Elevator activity in severe turbulence, in degrees RMS: 0.43 at minus 3 percent, 0.19 at 0 percent, 0.49 at plus 3 percent, 0.67 at plus 6 percent static margin">
-      <h3>Elevator activity in severe turbulence (degrees RMS, lower is better)</h3>
-      <div class="bar"><span>−3% margin</span><div><i style="width:54%"></i><b>0.43</b></div></div>
-      <div class="bar best"><span>0% (neutral)</span><div><i style="width:24%"></i><b>0.19</b></div></div>
-      <div class="bar"><span>+3% margin</span><div><i style="width:61%"></i><b>0.49</b></div></div>
-      <div class="bar"><span>+6% margin</span><div><i style="width:84%"></i><b>0.67</b></div></div>
-    </div>
-
-    <h3 class="sub">What is proven, and what is next</h3>
+    <h3 class="sub">Where we are</h3>
     <div class="scroll"><table class="grid-table" style="margin-top:0">
-      <thead><tr><th>Stage</th><th>Status</th><th>Evidence or goal</th></tr></thead>
       <tbody>
-        <tr><td class="us">Airframe</td><td>Built</td><td>Eighth design version, 1260 g, $344 in parts</td></tr>
-        <tr><td class="us">Real flight</td><td>Flown</td><td>Autopilot flights at +6% margin, with a small tail fin fitted, used to check the simulator to within 10%</td></tr>
-        <tr><td class="us">Simulator campaign</td><td>Complete</td><td>170 simulated flights on the real flight controller, which set the recommended 0% to +3% margin</td></tr>
-        <tr><td class="us">Energy check</td><td>Next</td><td>Measure real cruise power to confirm the range and endurance estimates</td></tr>
-        <tr><td class="us">Payload flights</td><td>Planned</td><td>Install the cameras, video link and Li-ion battery, then fly at up to 1450 g</td></tr>
-        <tr><td class="us">Pilot program</td><td>Planned</td><td>Put Kestrel SAR in front of a volunteer rescue team and redesign around their feedback</td></tr>
-        <tr><td class="us">Shearwater</td><td>Future</td><td>Blended-wing-body version with wingtip motors, designed for higher efficiency</td></tr>
+        <tr><td class="us">Airframe</td><td>Built</td><td>Eighth design version</td></tr>
+        <tr><td class="us">Real flights</td><td>Done</td><td>Autopilot flights with the stabilizer fitted, used to check the simulator</td></tr>
+        <tr><td class="us">Simulator</td><td>Done</td><td>The tailless design, in calm to severe turbulence</td></tr>
+        <tr><td class="us">Payload flights</td><td>Next</td><td>Fit the cameras and battery, then measure real flight time</td></tr>
+        <tr><td class="us">Rescue team trial</td><td>Planned</td><td>Fly with a volunteer team and redesign around their feedback</td></tr>
       </tbody>
     </table></div>
   </div>
 </section>
 
-<!-- MARKET -->
-<section id="market" class="block">
-  <div class="wrap reveal">
-    <span class="label">Market</span>
-    <h2>The drones rescue teams buy today start in the thousands</h2>
-    <p class="lead">Kestrel competes on price and time in the air. Multirotors remain the better tool for hovering and close inspection.</p>
-    <div class="scroll"><table class="grid-table">
-      <thead><tr><th></th><th class="us">Kestrel SAR (planned)</th><th>DJI Matrice 4T</th><th>senseFly eBee Geo</th></tr></thead>
-      <tbody>
-        <tr><th>Price</th><td class="us">$1,250</td><td>$7,849</td><td>$10,000 (2021 launch)</td></tr>
-        <tr><th>Flight time</th><td class="us">~1.5–2 h (estimate)</td><td>Up to 49 min</td><td>–</td></tr>
-        <tr><th>Type</th><td class="us">Fixed wing</td><td>Multirotor</td><td>Fixed wing</td></tr>
-        <tr><th>Thermal camera</th><td class="us">256×192</td><td>640×512</td><td>Sold for mapping</td></tr>
-        <tr><th>Can hover</th><td class="us">No</td><td>Yes</td><td>No</td></tr>
-        <tr><th>Best at</th><td class="us">Covering open ground for longer, at low cost</td><td>Close inspection, tight spaces, sharper thermal images</td><td>Survey mapping</td></tr>
-      </tbody>
-    </table></div>
-
-    <h3 class="sub">Who we can reach</h3>
-    <div class="stats" style="margin-top:32px">
-      <div class="stat"><div class="num">1,917</div><p>Search and rescue organizations in the United States. <a href="https://causeiq.com/directory/search-and-rescue-organizations-list">Cause IQ</a></p></div>
-      <div class="stat"><div class="num">18,873</div><p>All-volunteer fire departments in the United States. <a href="https://www.nvfc.org/wp-content/uploads/2026/02/2026-Fire-Service-Infographic.pdf">National Volunteer Fire Council, 2026</a></p></div>
-      <div class="stat"><div class="num"><em>$</em>26M</div><p>If each bought one Kestrel at $1,250. This is our starting market, inside a $44.4B civil drone market. <a href="https://droneii.com/the-83-billion-drone-market-by-2035">Drone Industry Insights</a></p></div>
-    </div>
-
-    <h3 class="sub">How we get there</h3>
-    <div class="steps" style="margin-top:32px">
-      <div class="step"><div class="n">01</div><h3>Pilot</h3><p>Fly with researchers and mapping teams first, then a volunteer rescue team. Their feedback shapes the kit.</p></div>
-      <div class="step"><div class="n">02</div><h3>Show</h3><p>Reach buyers with flight videos, open build documentation, and demos at RC events, science fairs and agricultural programs.</p></div>
-      <div class="step"><div class="n">03</div><h3>Sell</h3><p>Sell direct from this site and through drone marketplaces, as pre-cut kits with the autopilot already configured.</p></div>
-    </div>
-
-    <h3 class="sub">Why it is hard to copy</h3>
-    <p class="lead" style="margin-top:16px">The autopilot is open source. Our advantage is what we built around it: a simulator checked against real flights, a tuning process backed by 170 simulated flights, and a planned ecosystem of aircraft, training, spare parts and ground stations.</p>
-  </div>
-</section>
-
-<!-- IMPACT / BUSINESS -->
+<!-- MARKET AND BUSINESS -->
 <section id="impact" class="block">
-  <div class="wrap">
-    <div class="split reveal">
-      <div>
-        <span class="label">Impact &amp; Business</span>
-        <h2>A camera in the air for teams on tight budgets</h2>
-        <p class="lead">Kestrel is built for organizations with limited funding that need eyes in the air. Search and rescue comes first, through volunteer SAR teams and local fire and rescue departments, followed by mapping, agriculture and conservation. Researchers and mapping teams will be early testers who help refine the kit.</p>
-      </div>
-      <table class="specs">
-        <tr><td>First customers</td><td>Volunteer SAR teams, fire and rescue departments</td></tr>
-        <tr><td>Next markets</td><td>Mapping, agriculture, conservation</td></tr>
-        <tr><td>Early testers</td><td>Researchers, mapping teams</td></tr>
-        <tr><td>Market</td><td>$44.4B civil drone market in 2026, projected $83.0B by 2035</td></tr>
-        <tr><td>Price</td><td>$1,250</td></tr>
-        <tr><td>Sales</td><td>Direct online and drone marketplaces</td></tr>
-        <tr><td>Revenue</td><td>Aircraft, replacement parts, software</td></tr>
-        <tr><td>Next generation</td><td>Shearwater: a blended-wing-body version with wingtip motors, designed for higher efficiency</td></tr>
-      </table>
+  <div class="wrap reveal">
+    <span class="label">Market &amp; Business</span>
+    <h2>Priced for teams that buy their own gear</h2>
+    <p class="lead">Ember Eye, a San Diego State student project, is the closest design we found: a tailed aircraft at a similar cost. Kestrel has no tail, and its control software has been tested in turbulence.</p>
+    <div class="scroll"><table class="grid-table">
+      <thead><tr><th></th><th class="us">Kestrel SAR (planned)</th><th>SDSU Ember Eye</th><th>DJI Matrice 4T</th></tr></thead>
+      <tbody>
+        <tr><th>Cost</th><td class="us">$1,250</td><td>$870 in parts</td><td>$7,849</td></tr>
+        <tr><th>Flight time</th><td class="us">~1.5–2 h (estimate)</td><td>2 h (projected)</td><td>Up to 49 min</td></tr>
+        <tr><th>Design</th><td class="us">Tailless flying wing</td><td>Fixed wing with tail</td><td>Multirotor, can hover</td></tr>
+        <tr><th>Thermal camera</th><td class="us">Yes</td><td>Yes, with onboard AI</td><td>Yes, higher resolution</td></tr>
+        <tr><th>Status</th><td class="us">Airframe flown</td><td>Student prototype</td><td>On sale</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 class="sub">Who buys it</h3>
+    <p class="lead" style="margin-top:16px">Researchers and mapping teams test Kestrel first. Volunteer rescue teams and fire departments are the first customers. We sell direct, as pre-cut kits with the autopilot already set up.</p>
+    <div class="stats" style="margin-top:40px">
+      <div class="stat"><div class="num">1,917</div><p>Search and rescue organizations in the United States</p></div>
+      <div class="stat"><div class="num">18,873</div><p>All-volunteer fire departments</p></div>
+      <div class="stat"><div class="num"><em>$</em>26M</div><p>Starting market, if each bought one</p></div>
     </div>
 
-    <div class="reveal">
-      <h3 class="sub">What each aircraft earns</h3>
-      <div class="stats" style="margin-top:32px">
-        <div class="stat"><div class="num"><em>$</em>1,250</div><p>Price of one Kestrel SAR</p></div>
-        <div class="stat"><div class="num"><em>$</em>690</div><p>Estimated parts cost, with cameras, video link and Li-ion battery</p></div>
-        <div class="stat"><div class="num"><em>$</em>560</div><p>Left per aircraft (45%) to cover assembly, shipping, support and growth</p></div>
-      </div>
-      <div class="scroll"><table class="grid-table">
-        <thead><tr><th>If we sell</th><th>Revenue</th><th>Parts</th><th class="us">Left after parts</th></tr></thead>
-        <tbody>
-          <tr><td>10 aircraft</td><td>$12,500</td><td>$6,900</td><td class="us">$5,600</td></tr>
-          <tr><td>50 aircraft</td><td>$62,500</td><td>$34,500</td><td class="us">$28,000</td></tr>
-          <tr><td>100 aircraft</td><td>$125,000</td><td>$69,000</td><td class="us">$56,000</td></tr>
-        </tbody>
-      </table></div>
-      <p class="note">Sales scenarios, before labor and overhead. Replacement parts and software would add to them.</p>
-      <p class="note">Spent so far: $648 on the research aircraft, including bulk materials and the RC transmitter. Next cost: about $690 in parts for the first payload-equipped aircraft.</p>
-      <!-- FUNDING: fill in and remove the comment marks when decided
-      <h3 class="sub">What we need</h3>
-      <p class="lead" style="margin-top:16px">We are raising $[amount] from [grants / sponsors / pre-orders] to pay for [pilot aircraft, insurance, licensing].</p>
-      -->
+    <h3 class="sub">What each sale earns</h3>
+    <div class="stats" style="margin-top:32px">
+      <div class="stat"><div class="num"><em>$</em>845</div><p>Estimated parts: aircraft $690, video screen and radio controller $155</p></div>
+      <div class="stat"><div class="num"><em>$</em>405</div><p>Left per sale for assembly, support and growth</p></div>
+      <div class="stat"><div class="num"><em>$</em>648</div><p>Spent so far, on the research aircraft</p></div>
     </div>
+    <!-- FUNDING: fill in and remove the comment marks when decided
+    <h3 class="sub">What we need</h3>
+    <p class="lead" style="margin-top:16px">We are raising $[amount] from [grants / sponsors / pre-orders] to pay for [pilot aircraft, insurance, licensing].</p>
+    -->
+
+    <h3 class="sub">What comes next</h3>
+    <p class="lead" style="margin-top:16px">The autopilot is open source. Our edge is a simulator checked against real flights, and the tuning data behind every kit. After Kestrel comes Shearwater, a blended-wing-body version with wingtip motors.</p>
   </div>
 </section>
 
@@ -510,30 +446,10 @@
   </div>
 </section>
 
-<!-- SOURCES -->
-<section id="sources" class="block">
-  <div class="wrap reveal">
-    <span class="label">Sources</span>
-    <h2>Check our work</h2>
-    <ol class="sources">
-      <li>Bregman, E. (2026). <em>Quantifying How Static Margin Affects Low-Cost Artificially Stabilized Flying Wings Under Varying Turbulence Intensities</em>. Mamaroneck High School. Source for all Kestrel test results, weights and airframe costs.</li>
-      <li>DroneXL (2021). senseFly eBee Geo launch price. <a href="https://dronexl.co/2021/02/02/ebee-geo-drone-sensefly/">dronexl.co</a></li>
-      <li>Denver Gazette (Feb. 14, 2022). Study of Colorado search and rescue. <a href="https://www.denvergazette.com/?p=68533">denvergazette.com</a></li>
-      <li>Global Drone HQ (2026). DJI Matrice 4T price. <a href="https://globaldronehq.com/blogs/news/best-drones-for-search-and-rescue-sar-in-2026">globaldronehq.com</a></li>
-      <li>DroneBundle (2026). DJI Matrice 4T flight time and thermal camera. <a href="https://dronebundle.com/blog/dji-matrice-4t">dronebundle.com</a></li>
-      <li>Cause IQ. Search and rescue organizations. <a href="https://causeiq.com/directory/search-and-rescue-organizations-list">causeiq.com</a></li>
-      <li>National Volunteer Fire Council (2026). Fire service infographic. <a href="https://www.nvfc.org/wp-content/uploads/2026/02/2026-Fire-Service-Infographic.pdf">nvfc.org</a></li>
-      <li>Drone Industry Insights (2026). Drone Market Report 2026–2035. <a href="https://droneii.com/the-83-billion-drone-market-by-2035">droneii.com</a></li>
-      <li>Claude, an AI tool by Anthropic (2026), was used to help code and draft this website, find sources, and calculate the range, endurance and payload cost estimates. Two launch photos were sharpened with Real-ESRGAN, an AI upscaler. <a href="https://claude.ai">claude.ai</a></li>
-    </ol>
-    <p class="note">Range and endurance are estimates calculated from our simulator's energy data.</p>
-  </div>
-</section>
-
 <footer id="contact">
   <div class="wrap">
     <a href="#" class="logo">BRS<span>.</span>AERO</a>
-    <p><a href="mailto:brsaero42@gmail.com">brsaero42@gmail.com</a> · Conrad Challenge 2026–2027</p>
+    <p><a href="mailto:brsaero42@gmail.com">brsaero42@gmail.com</a> · <a href="sources.html" style="text-decoration:underline">Sources</a> · Conrad Challenge 2026–2027</p>
   </div>
 </footer>
 
