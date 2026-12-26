@@ -72,6 +72,7 @@
   .sar .bg { background: #111 url('images/sar.jpg') 70% 35% / cover no-repeat; }
   .sar .bg::after { background: linear-gradient(to top, rgba(0,0,0,.95) 0%, rgba(0,0,0,.45) 40%, rgba(0,0,0,.05) 70%, rgba(0,0,0,.35) 100%); }
   .sar { min-height: 100vh; }
+  .sar .label { color: #fff; }
   .ph-note { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); color: #333; font-family: var(--head); letter-spacing: .2em; font-size: 1rem; z-index: 1; text-align: center; }
 
   .btn { display: inline-block; padding: 16px 40px; border: 2px solid var(--text); font-weight: 600; font-size: 1rem; transition: all .25s; }
@@ -83,7 +84,7 @@
   .scroll-cue { position: absolute; bottom: 36px; left: 50%; transform: translateX(-50%); width: 1px; height: 56px; background: linear-gradient(var(--red), transparent); z-index: 2; }
 
   /* STANDARD SECTIONS */
-  section.block { padding: 140px 0; border-top: 1px solid var(--line); }
+  section.block { padding: 104px 0; border-top: 1px solid var(--line); }
   section.block h2 { font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 700; line-height: 1; margin-bottom: 28px; max-width: 900px; }
   .lead { font-size: 1.15rem; color: #bdbdbd; max-width: 680px; }
 
@@ -203,7 +204,7 @@
     .shots, .trio, .callouts, .split, .steps, .stats { grid-template-columns: 1fr; }
     .stat + .stat { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); }
     .stat { padding: 32px 0; }
-    section.block { padding: 96px 0; }
+    section.block { padding: 72px 0; }
   }
 </style>
 </head>
@@ -244,11 +245,11 @@
   <div class="wrap reveal">
     <span class="label">The Problem</span>
     <h2>Rescue teams need more time in the air for less money</h2>
-    <p class="lead">Volunteer rescue teams pay for much of their own gear. The thermal drones sold to them cost thousands of dollars and fly for under an hour.</p>
+    <p class="lead">Volunteers pay for much of their own gear. New thermal drones cost thousands of dollars and fly for under an hour.</p>
     <div class="stats">
       <div class="stat"><div class="num">3,600<em>+</em></div><p>Search and rescue incidents a year in Colorado alone</p></div>
       <div class="stat"><div class="num">2,800</div><p>Unpaid volunteers who answer them</p></div>
-      <div class="stat"><div class="num"><em>$</em>1,587</div><p>What each volunteer spends a year on gear, gas and training</p></div>
+      <div class="stat"><div class="num"><em>$</em>1,587</div><p>Each volunteer's yearly spend on gear, gas and training</p></div>
     </div>
     <p class="note">Denver Gazette, 2022. <a href="sources.html">All sources</a></p>
   </div>
@@ -259,7 +260,7 @@
   <div class="wrap reveal">
     <span class="label">Our Story</span>
     <h2>Eight versions in, we had an aircraft worth sharing</h2>
-    <p class="lead">Kestrel began as a research question: could a cheap autopilot do the job of a tail? Eight designs later, we had a flying wing built from $344 in parts and the data to show how it behaves.</p>
+    <p class="lead">It began as a research question: could a cheap autopilot do the job of a tail? Eight designs later, we had a flying wing built from $344 in parts.</p>
     <div class="trio">
       <div><h3>Mission</h3><p>Give volunteer rescue teams an aircraft they can afford.</p></div>
       <div><h3>Vision</h3><p>Every rescue team has a camera in the air.</p></div>
@@ -273,7 +274,7 @@
   <div class="bg" role="img" aria-label="Render of the red Kestrel SAR flying over open fields"></div>
   <div class="wrap reveal">
     <span class="label">The Solution</span>
-    <h2>A software-stabilized flying wing built for search and rescue</h2>
+    <h2>Built for search and rescue</h2>
   </div>
   <p class="tagline">Concept render</p>
 </section>
@@ -285,22 +286,22 @@
       <div>
         <span class="label">Concept</span>
         <h2>Kestrel SAR</h2>
-        <p class="lead">The research aircraft is built and has flown. Kestrel SAR is the next step: the same airframe with a thermal camera, a daylight camera, a live video link and a larger battery. It has not been built yet.</p>
+        <p class="lead">The research aircraft is built and has flown. Kestrel SAR, not yet built, adds two cameras, live video and a larger battery.</p>
       </div>
       <table class="specs">
         <tr><td>Cameras</td><td>256×192 thermal + daylight FPV</td></tr>
-        <tr><td>Video link</td><td>5.8 GHz analog, about 1 km</td></tr>
+        <tr><td>Search area</td><td>About 3.1 km² per launch site (1 km radius)</td></tr>
         <tr><td>Battery</td><td>3S2P Li-ion, ~108 Wh</td></tr>
         <tr><td>Flight time</td><td>~1.5–2 h (estimate)</td></tr>
         <tr><td>Max takeoff weight</td><td>~1450 g</td></tr>
       </table>
     </div>
     <div class="steps reveal">
-      <div class="step"><div class="n">01</div><h3>Longer searches</h3><p>A fixed wing needs less power than a multirotor to stay up, so one battery lasts longer.</p></div>
-      <div class="step"><div class="n">02</div><h3>Steady in rough air</h3><p>Our tests found a balance setting where the autopilot works less and holds attitude better.</p></div>
-      <div class="step"><div class="n">03</div><h3>Carried to the search</h3><p>It packs flat enough to carry in an open backpack. It launches from a bungee rail, which keeps hands clear of the propeller. Hand launch is also possible, using the autopilot's automatic takeoff.</p></div>
+      <div class="step"><div class="n">01</div><h3>Longer searches</h3><p>It scans about 1.2 km² an hour (estimate). One battery can cover more than half the search area.</p></div>
+      <div class="step"><div class="n">02</div><h3>Steady in rough air</h3><p>At neutral balance, the autopilot does about two-thirds less pitch work and holds roll better than at our most stable setting.</p></div>
+      <div class="step"><div class="n">03</div><h3>Carried to the search</h3><p>It fits in an open backpack. It launches from a bungee rail, or by hand using the autopilot's automatic takeoff.</p></div>
     </div>
-    <p class="note reveal" style="margin-top:40px"><strong style="color:var(--text);font-weight:500">Flying it legally.</strong> Volunteer teams fly under FAA Part 107: a certified remote pilot, a registered aircraft, and the aircraft kept within sight. Kestrel carries Remote ID. Its video link needs an amateur radio license.</p>
+    <p class="note reveal" style="margin-top:40px"><strong style="color:var(--text);font-weight:500">Flying it legally.</strong> Volunteer teams fly under FAA Part 107, with a certified pilot, a registered aircraft with Remote ID, and the aircraft in sight. The video link needs an amateur radio license.</p>
   </div>
 </section>
 
@@ -311,11 +312,11 @@
       <div>
         <span class="label">Technology</span>
         <h2>Software does the job of a tail</h2>
-        <p class="lead">Kestrel is a tailless flying wing. An open-source autopilot keeps it stable, using separate control surfaces for pitch, roll and yaw. Why no tail? Fewer parts to build, carry and break, and an aircraft that packs flat.</p>
+        <p class="lead">An open-source autopilot keeps Kestrel stable. Why no tail? Fewer parts to build, carry and break, and an aircraft that packs flat.</p>
       </div>
       <table class="specs">
         <tr><td>Wingspan</td><td>1.81 m</td></tr>
-        <tr><td>Airframe mass</td><td>1260 g</td></tr>
+        <tr><td>Flying weight</td><td>1260 g, without cameras</td></tr>
         <tr><td>Cruise speed</td><td>17 m/s</td></tr>
         <tr><td>Autopilot</td><td>ArduPilot</td></tr>
         <tr><td>Packed size</td><td>About 250 × 880 × 60 mm, wings off</td></tr>
@@ -334,13 +335,12 @@
       </div>
       <ol class="callouts">
         <li><strong>Symmetric wing</strong>No built-in stability. The autopilot provides it.</li>
-        <li><strong>Elevators and ailerons</strong>Separate surfaces for pitch and roll.</li>
+        <li><strong>Elevators and ailerons</strong>Control pitch and roll separately.</li>
         <li><strong>Drag rudders</strong>Steer without a vertical tail.</li>
-        <li><strong>Sliding battery tray</strong>Sets the balance point without adding weight.</li>
+        <li><strong>Sliding battery tray</strong>Sets the balance point.</li>
         <li><strong>Airspeed probe and GPS</strong>Let the autopilot fly a route.</li>
         <li><strong>Rear motor</strong>Keeps the nose clear for cameras.</li>
       </ol>
-      <p class="note">CAD render of the research aircraft.</p>
     </div>
     <!-- VIDEO: put your YouTube ID in VIDEO_ID near the bottom of this file. The player stays hidden until then. -->
     <div id="video" class="video" hidden></div>
@@ -352,13 +352,13 @@
   <div class="wrap reveal">
     <span class="label">Proof of Concept</span>
     <h2>170 simulated flights across four stability settings</h2>
-    <p class="lead">We ran Kestrel's real flight controller in a simulator, at four balance settings and four turbulence levels. Near-neutral balance gave steadier control. It also used about 1% less energy in calm-air simulation.</p>
+    <p class="lead">We ran Kestrel's real flight controller in a simulator, in calm to severe turbulence. Near-neutral balance gave steadier control and used about 1% less energy in calm air.</p>
     <div class="stats">
       <div class="stat"><div class="num">65–72<em>%</em></div><p>Less elevator activity at neutral balance than at +6%</p></div>
       <div class="stat"><div class="num">25–37<em>%</em></div><p>Lower pitch error at +3% than at any other setting</p></div>
       <div class="stat"><div class="num">16–18<em>%</em></div><p>Lower roll error at neutral than at +6%</p></div>
     </div>
-    <p class="note">All measured in simulated turbulence.</p>
+    <p class="note">Balance: 0% is neutral, and higher is more nose-heavy and naturally stable. Percentages above are from simulated turbulence.</p>
 
     <div class="bars" role="img" aria-label="Elevator activity in severe turbulence, in degrees RMS: 0.43 at minus 3 percent, 0.19 at 0 percent, 0.49 at plus 3 percent, 0.67 at plus 6 percent">
       <h3>Elevator activity in severe turbulence (degrees, lower is better)</h3>
@@ -370,22 +370,20 @@
 
     <h3 class="sub">Built and launched</h3>
     <div class="shots">
-      <figure class="wide"><img src="images/aircraft.jpg" width="1800" height="1400" loading="lazy" alt="The finished research aircraft with foam wings, 3D-printed body and yellow drag rudders"><figcaption>The research aircraft. A real photo with the background removed.</figcaption></figure>
+      <figure class="wide"><img src="images/aircraft.jpg" width="1800" height="1400" loading="lazy" alt="The finished research aircraft with foam wings, 3D-printed body and yellow drag rudders"><figcaption>The research aircraft (real photo, background removed)</figcaption></figure>
       <figure><img src="images/cnc.jpg" loading="lazy" alt="A foam wing half being milled on a CNC machine"><figcaption>Milling a wing half from foam</figcaption></figure>
-      <figure><img src="images/setup.jpg" loading="lazy" alt="The aircraft on its wooden launch rails on a grass field"><figcaption>Initial testing: on the launch rails, stabilizer on</figcaption></figure>
+      <figure><img src="images/setup.jpg" loading="lazy" alt="The aircraft on its wooden launch rails on a grass field"><figcaption>Initial testing: on the rails, stabilizer on</figcaption></figure>
       <figure><img src="images/rail.jpg" loading="lazy" alt="The aircraft just past the end of the launch rails"><figcaption>Initial testing: leaving the rails, stabilizer off</figcaption></figure>
-      <figure><img src="images/launch.jpg" loading="lazy" alt="The aircraft in the air during a bungee launch, with the yellow tow line below it"><figcaption>Initial testing: airborne on the bungee line, stabilizer on</figcaption></figure>
+      <figure><img src="images/launch.jpg" loading="lazy" alt="The aircraft in the air during a bungee launch, with the yellow tow line below it"><figcaption>Initial testing: airborne, stabilizer on</figcaption></figure>
     </div>
-    <p class="note">We used a removable vertical stabilizer while tuning the autopilot. The final design has no vertical tail.</p>
+    <p class="note">The removable stabilizer was for tuning. The final design has no vertical tail.</p>
 
     <h3 class="sub">Where we are</h3>
     <div class="scroll"><table class="grid-table" style="margin-top:0">
       <tbody>
-        <tr><td class="us">Airframe</td><td>Built</td><td>Eighth design version</td></tr>
-        <tr><td class="us">Real flights</td><td>Done</td><td>Autopilot flights with the stabilizer fitted, used to check the simulator</td></tr>
-        <tr><td class="us">Simulator</td><td>Done</td><td>The tailless design, in calm to severe turbulence</td></tr>
-        <tr><td class="us">Payload flights</td><td>Next</td><td>Fit the cameras and battery, then measure real flight time</td></tr>
-        <tr><td class="us">Rescue team trial</td><td>Planned</td><td>Fly with a volunteer team and redesign around their feedback</td></tr>
+        <tr><td class="us">Done</td><td>Airframe built. Autopilot flights with the stabilizer on. Tailless design tested in the simulator.</td></tr>
+        <tr><td class="us">Next</td><td>Fit the cameras and battery, then measure real flight time.</td></tr>
+        <tr><td class="us">Then</td><td>Club and farm trials, followed by a volunteer rescue team.</td></tr>
       </tbody>
     </table></div>
   </div>
@@ -396,39 +394,41 @@
   <div class="wrap reveal">
     <span class="label">Market &amp; Business</span>
     <h2>Priced for teams that buy their own gear</h2>
-    <p class="lead">Ember Eye, a San Diego State student project, is the closest design we found: a tailed aircraft at a similar cost. Kestrel has no tail, and its control software has been tested in turbulence.</p>
+    <p class="lead">San Diego State's Ember Eye is the closest design we found, at a similar cost but with a tail. Kestrel has no tail, and its control software has been tested in turbulence.</p>
     <div class="scroll"><table class="grid-table">
-      <thead><tr><th></th><th class="us">Kestrel SAR (planned)</th><th>SDSU Ember Eye</th><th>DJI Matrice 4T</th></tr></thead>
+      <thead><tr><th></th><th class="us">Kestrel SAR (planned)</th><th>SDSU Ember Eye</th><th>Autel EVO Lite 640T</th></tr></thead>
       <tbody>
-        <tr><th>Cost</th><td class="us">$1,250</td><td>$870 in parts</td><td>$7,849</td></tr>
-        <tr><th>Flight time</th><td class="us">~1.5–2 h (estimate)</td><td>2 h (projected)</td><td>Up to 49 min</td></tr>
+        <tr><th>Parts cost</th><td class="us">$845</td><td>$870</td><td>–</td></tr>
+        <tr><th>Price</th><td class="us">$1,250</td><td>Not for sale</td><td>$3,359</td></tr>
+        <tr><th>Flight time</th><td class="us">~1.5–2 h (estimate)</td><td>2 h (projected)</td><td>Up to 40 min</td></tr>
         <tr><th>Design</th><td class="us">Tailless flying wing</td><td>Fixed wing with tail</td><td>Multirotor, can hover</td></tr>
-        <tr><th>Thermal camera</th><td class="us">Yes</td><td>Yes, with onboard AI</td><td>Yes, higher resolution</td></tr>
+        <tr><th>Thermal camera</th><td class="us">256×192</td><td>Yes, with onboard AI</td><td>640×512</td></tr>
         <tr><th>Status</th><td class="us">Airframe flown</td><td>Student prototype</td><td>On sale</td></tr>
       </tbody>
     </table></div>
 
     <h3 class="sub">Who buys it</h3>
-    <p class="lead" style="margin-top:16px">Researchers and mapping teams test Kestrel first. Volunteer rescue teams and fire departments are the first customers. We sell direct, as a complete aircraft with the autopilot already set up.</p>
+    <p class="lead" style="margin-top:16px">School drone clubs, RC clubs, farmers and conservation groups fly Kestrel first. Volunteer rescue teams and fire departments are our main customers. We sell direct, as a complete aircraft.</p>
     <div class="stats" style="margin-top:40px">
-      <div class="stat"><div class="num">1,917</div><p>Search and rescue organizations in the United States</p></div>
-      <div class="stat"><div class="num">18,873</div><p>All-volunteer fire departments</p></div>
+      <div class="stat"><div class="num">1,917</div><p>U.S. search and rescue organizations</p></div>
+      <div class="stat"><div class="num">18,873</div><p>All-volunteer U.S. fire departments</p></div>
       <div class="stat"><div class="num"><em>$</em>26M</div><p>Starting market, if each bought one</p></div>
     </div>
 
     <h3 class="sub">What each sale earns</h3>
     <div class="stats" style="margin-top:32px">
-      <div class="stat"><div class="num"><em>$</em>845</div><p>Estimated parts: aircraft $690, video screen and radio controller $155</p></div>
-      <div class="stat"><div class="num"><em>$</em>405</div><p>Left per sale for assembly, support and growth</p></div>
+      <div class="stat"><div class="num"><em>$</em>845</div><p>Estimated parts: $690 aircraft, $155 screen and controller</p></div>
+      <div class="stat"><div class="num"><em>$</em>405</div><p>Left per sale. Assembly labor is minimal: most of the build is CNC and 3D-printing time.</p></div>
       <div class="stat"><div class="num"><em>$</em>648</div><p>Spent so far, on the research aircraft</p></div>
     </div>
+    <p class="note">At 50 aircraft a year: $62,500 in sales, $20,250 left after parts.</p>
     <!-- FUNDING: fill in and remove the comment marks when decided
     <h3 class="sub">What we need</h3>
     <p class="lead" style="margin-top:16px">We are raising $[amount] from [grants / sponsors / pre-orders] to pay for [pilot aircraft, insurance, licensing].</p>
     -->
 
     <h3 class="sub">What comes next</h3>
-    <p class="lead" style="margin-top:16px">The autopilot is open source. Our edge is a simulator checked against real flights, and the tuning data behind every aircraft. After Kestrel comes Shearwater, a blended-wing-body version with wingtip motors.</p>
+    <p class="lead" style="margin-top:16px">Our edge is a simulator checked against real flights, and the tuning data behind every aircraft. After Kestrel comes Shearwater, a blended-wing-body version with wingtip motors.</p>
   </div>
 </section>
 
