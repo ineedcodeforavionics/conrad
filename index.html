@@ -166,10 +166,8 @@
   .sources a, .lead a, .note a { text-decoration: underline; }
 
   /* TEAM */
-  .initials { display: flex; align-items: center; justify-content: center; font: 700 4rem var(--head); color: #444; letter-spacing: .08em; }
   .team { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; margin-top: 80px; }
-  .member .photo { aspect-ratio: 3/4; background: #111; border: 1px solid var(--line); margin-bottom: 20px; object-fit: cover; width: 100%; filter: grayscale(100%); transition: filter .4s; }
-  .member:hover .photo { filter: grayscale(0%); }
+  .member { border-top: 1px solid var(--line); padding-top: 24px; }
   .member h3 { font-size: 1.5rem; font-weight: 600; }
   .member .role { color: var(--red); font-family: var(--head); text-transform: uppercase; letter-spacing: .2em; font-size: .85rem; }
   .member p { color: var(--muted); font-size: .95rem; margin-top: 8px; }
@@ -199,7 +197,6 @@
     .grid-table th, .grid-table td { padding: 12px 10px 12px 0; }
     .grid-table thead th { letter-spacing: .03em; }
     .team { grid-template-columns: 1fr 1fr; gap: 28px 20px; }
-    .initials { aspect-ratio: 1; font-size: 2.6rem; }
     .member h3 { font-size: 1.2rem; }
     .pin { width: 22px; height: 22px; font-size: .8rem; line-height: 22px; }
     .shots, .trio, .callouts, .split, .steps, .stats { grid-template-columns: 1fr; }
@@ -385,10 +382,11 @@
     <div class="shots">
       <figure class="wide"><img src="images/aircraft.jpg" width="1800" height="1400" loading="lazy" alt="The finished research aircraft with foam wings, 3D-printed body and yellow drag rudders"><figcaption>The finished research aircraft. A real photo with the background removed.</figcaption></figure>
       <figure><img src="images/cnc.jpg" loading="lazy" alt="A foam wing half being milled on a CNC machine, with channels for the spar and servo wiring"><figcaption>Milling a wing half from foam, with channels for the carbon spar and servos</figcaption></figure>
-      <figure><img src="images/setup.jpg" loading="lazy" alt="The aircraft on its wooden launch rails on a grass field"><figcaption>On the launch rails, with the tail fin used for early flights</figcaption></figure>
-      <figure><img src="images/rail.jpg" loading="lazy" alt="The aircraft just past the end of the launch rails"><figcaption>Leaving the rails</figcaption></figure>
-      <figure><img src="images/launch.jpg" loading="lazy" alt="The aircraft in the air during a bungee launch, with the yellow tow line below it"><figcaption>Airborne on the bungee line</figcaption></figure>
+      <figure><img src="images/setup.jpg" loading="lazy" alt="The aircraft on its wooden launch rails on a grass field"><figcaption>Initial testing: on the launch rails with the vertical stabilizer fitted</figcaption></figure>
+      <figure><img src="images/rail.jpg" loading="lazy" alt="The aircraft just past the end of the launch rails"><figcaption>Initial testing: leaving the rails</figcaption></figure>
+      <figure><img src="images/launch.jpg" loading="lazy" alt="The aircraft in the air during a bungee launch, with the yellow tow line below it"><figcaption>Initial testing: airborne on the bungee line</figcaption></figure>
     </div>
+    <p class="note">Flight photos are from initial testing with a removable vertical stabilizer, used while tuning the autopilot. The final design has no vertical tail.</p>
 
     <div class="bars" role="img" aria-label="Elevator activity in severe turbulence, in degrees RMS: 0.43 at minus 3 percent, 0.19 at 0 percent, 0.49 at plus 3 percent, 0.67 at plus 6 percent static margin">
       <h3>Elevator activity in severe turbulence (degrees RMS, lower is better)</h3>
@@ -504,11 +502,10 @@
     <h2>BRS Aerospace</h2>
     <p class="lead">Mamaroneck High School &amp; Greenwich High School, NY &amp; CT</p>
     <div class="team">
-      <!-- One block per member. Replace the initials div with <img class="photo" src="images/name.jpg" alt="Name"> -->
-      <div class="member"><div class="photo initials" aria-hidden="true">EB</div><div class="role">CEO</div><h3>Ethan Bregman</h3><p>Lead author of the flight stability study behind Kestrel.</p></div>
-      <div class="member"><div class="photo initials" aria-hidden="true">NR</div><div class="role">CFO</div><h3>Nate Rotem</h3><!-- <p>one-line bio</p> --></div>
-      <div class="member"><div class="photo initials" aria-hidden="true">SS</div><div class="role">COO</div><h3>Sam Skuratovsky</h3><!-- <p>one-line bio</p> --></div>
-      <div class="member"><div class="photo initials" aria-hidden="true">MB</div><div class="role">Coach</div><h3>Marina Bregman</h3><!-- <p>one-line bio</p> --></div>
+      <div class="member"><div class="role">CEO</div><h3>Ethan Bregman</h3></div>
+      <div class="member"><div class="role">CFO</div><h3>Nate Rotem</h3></div>
+      <div class="member"><div class="role">COO</div><h3>Sam Skuratovsky</h3></div>
+      <div class="member"><div class="role">Coach</div><h3>Marina Bregman</h3></div>
     </div>
   </div>
 </section>
