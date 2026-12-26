@@ -134,6 +134,14 @@
   .note { color: #a8a8a8; font-size: .9rem; margin-top: 20px; max-width: 800px; }
   .full .tagline { position: absolute; right: 24px; bottom: 20px; margin: 0; font-size: .85rem; color: #c8c8c8; z-index: 2; }
 
+  /* PHOTOS */
+  .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 32px; }
+  .shots .wide { grid-column: 1 / -1; }
+  .shots img { width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; border: 1px solid var(--line); }
+  .shots .wide img { aspect-ratio: auto; max-width: 1000px; margin: 0 auto; border: 0; }
+  .shots figcaption { color: #a8a8a8; font-size: .95rem; margin-top: 10px; }
+  .shots .wide figcaption { text-align: center; }
+
   /* BARS */
   .bars { margin-top: 64px; max-width: 800px; }
   .bars h3 { font-size: 1.3rem; font-weight: 600; margin-bottom: 20px; }
@@ -194,7 +202,7 @@
     .initials { aspect-ratio: 1; font-size: 2.6rem; }
     .member h3 { font-size: 1.2rem; }
     .pin { width: 22px; height: 22px; font-size: .8rem; line-height: 22px; }
-    .trio, .callouts, .split, .steps, .stats { grid-template-columns: 1fr; }
+    .shots, .trio, .callouts, .split, .steps, .stats { grid-template-columns: 1fr; }
     .stat + .stat { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); }
     .stat { padding: 32px 0; }
     section.block { padding: 96px 0; }
@@ -373,6 +381,15 @@
       <div class="stat"><div class="num"><em>$</em>344</div><p>Parts cost of the airframe, not including the camera payload</p></div>
     </div>
 
+    <h3 class="sub">Built and launched</h3>
+    <div class="shots">
+      <figure class="wide"><img src="images/aircraft.jpg" width="1800" height="1400" loading="lazy" alt="The finished research aircraft with foam wings, 3D-printed body and yellow drag rudders"><figcaption>The finished research aircraft. A real photo with the background removed.</figcaption></figure>
+      <figure><img src="images/cnc.jpg" loading="lazy" alt="A foam wing half being milled on a CNC machine, with channels for the spar and servo wiring"><figcaption>Milling a wing half from foam, with channels for the carbon spar and servos</figcaption></figure>
+      <figure><img src="images/setup.jpg" loading="lazy" alt="The aircraft on its wooden launch rails on a grass field"><figcaption>On the launch rails, with the tail fin used for early flights</figcaption></figure>
+      <figure><img src="images/rail.jpg" loading="lazy" alt="The aircraft just past the end of the launch rails"><figcaption>Leaving the rails</figcaption></figure>
+      <figure><img src="images/launch.jpg" loading="lazy" alt="The aircraft in the air during a bungee launch, with the yellow tow line below it"><figcaption>Airborne on the bungee line</figcaption></figure>
+    </div>
+
     <div class="bars" role="img" aria-label="Elevator activity in severe turbulence, in degrees RMS: 0.43 at minus 3 percent, 0.19 at 0 percent, 0.49 at plus 3 percent, 0.67 at plus 6 percent static margin">
       <h3>Elevator activity in severe turbulence (degrees RMS, lower is better)</h3>
       <div class="bar"><span>−3% margin</span><div><i style="width:54%"></i><b>0.43</b></div></div>
@@ -510,7 +527,7 @@
       <li>Cause IQ. Search and rescue organizations. <a href="https://causeiq.com/directory/search-and-rescue-organizations-list">causeiq.com</a></li>
       <li>National Volunteer Fire Council (2026). Fire service infographic. <a href="https://www.nvfc.org/wp-content/uploads/2026/02/2026-Fire-Service-Infographic.pdf">nvfc.org</a></li>
       <li>Drone Industry Insights (2026). Drone Market Report 2026–2035. <a href="https://droneii.com/the-83-billion-drone-market-by-2035">droneii.com</a></li>
-      <li>Claude, an AI tool by Anthropic (2026), was used to help code and draft this website, find sources, and calculate the range, endurance and payload cost estimates. <a href="https://claude.ai">claude.ai</a></li>
+      <li>Claude, an AI tool by Anthropic (2026), was used to help code and draft this website, find sources, and calculate the range, endurance and payload cost estimates. Two launch photos were sharpened with Real-ESRGAN, an AI upscaler. <a href="https://claude.ai">claude.ai</a></li>
     </ol>
     <p class="note">Range and endurance are estimates calculated from our simulator's energy data.</p>
   </div>
