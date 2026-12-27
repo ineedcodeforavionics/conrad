@@ -87,12 +87,12 @@
   .scroll-cue { position: absolute; bottom: 36px; left: 50%; transform: translateX(-50%); width: 1px; height: 56px; background: linear-gradient(var(--red), transparent); z-index: 2; }
 
   /* STANDARD SECTIONS */
-  section.block { padding: 104px 0; border-top: 1px solid var(--line); }
+  section.block { padding: 72px 0; border-top: 1px solid var(--line); }
   section.block h2 { font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 700; line-height: 1; margin-bottom: 28px; max-width: 900px; }
   .lead { font-size: 1.15rem; color: #bdbdbd; max-width: 680px; }
 
   /* STATS */
-  .stats { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 80px; border-top: 1px solid var(--line); }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 48px; border-top: 1px solid var(--line); }
   .stat { padding: 40px 40px 0 0; }
   .stat + .stat { border-left: 1px solid var(--line); padding-left: 40px; }
   .stat .num { font-family: var(--head); font-size: clamp(3rem, 6vw, 5rem); font-weight: 700; line-height: 1; }
@@ -165,7 +165,7 @@
   .grid-table tbody th { font-weight: 400; color: #a8a8a8; }
   .grid-table .us { color: #fff; font-weight: 500; }
   .grid-table thead .us { color: #ff4a44; }
-  .sub { font-size: 1.8rem; font-weight: 600; margin-top: 88px; }
+  .sub { font-size: 1.8rem; font-weight: 600; margin-top: 56px; }
   .sources { margin: 32px 0 0 20px; color: #a8a8a8; font-size: .95rem; }
   .sources li { margin-bottom: 10px; overflow-wrap: anywhere; }
   .sources a, .lead a, .note a { text-decoration: underline; }
@@ -184,10 +184,10 @@
   footer a:hover { color: var(--red); }
 
   /* REVEAL ON SCROLL */
-  .reveal { opacity: 0; transform: translateY(40px); transition: opacity 1s ease, transform 1s ease; }
-  .reveal.in { opacity: 1; transform: none; }
+  .anim .reveal { opacity: 0; transform: translateY(24px); transition: opacity .6s ease, transform .6s ease; }
+  .anim .reveal.in { opacity: 1; transform: none; }
 
-  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+  @media (prefers-reduced-motion: reduce) { .anim .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
   @media (max-width: 1000px) {
     .wrap { padding: 0 24px; }
     .menu { display: block; }
@@ -207,7 +207,7 @@
     .shots, .trio, .callouts, .split, .steps, .stats { grid-template-columns: 1fr; }
     .stat + .stat { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); }
     .stat { padding: 32px 0; }
-    section.block { padding: 72px 0; }
+    section.block { padding: 52px 0; }
   }
 </style>
 </head>
@@ -265,10 +265,11 @@
     <h2>Eight versions in, we had an aircraft worth sharing</h2>
     <p class="lead">"I set out to build a search and rescue aircraft after hearing stories of sailors lost at sea during Safety at Sea training. My research led me to the unswept flying wing. To get it to the people who need it, I brought in business-minded friends I knew had the mission at heart."</p>
     <p class="note">Ethan Bregman, CEO. Eight designs later, we had a flying wing built from $344 in parts.</p>
+    <p class="lead" style="margin-top:20px">The sea is still the goal. It demands weather resistance and launch options we don't have yet, so Kestrel will prove itself on land first.</p>
     <div class="trio">
       <div><h3>Mission</h3><p>Give volunteer rescue teams an aircraft they can afford.</p></div>
       <div><h3>Vision</h3><p>Every rescue team has a camera in the air.</p></div>
-      <div><h3>Values</h3><p>Test before we claim. Publish what we find. Build with parts anyone can buy.</p></div>
+      <div><h3>Values</h3><p>Test before we claim. Share our results. Build with parts anyone can buy.</p></div>
     </div>
   </div>
 </section>
@@ -315,7 +316,7 @@
   <div class="wrap reveal">
     <span class="label">Technology</span>
     <h2>Software does the job of a tail</h2>
-    <p class="lead">Most low-cost aircraft are shaped to be naturally stable. Kestrel relies on the open-source ArduPilot autopilot instead, with separate control surfaces for pitch, roll and yaw. No tail means fewer parts to build, carry and break.</p>
+    <p class="lead">Most low-cost aircraft are shaped to be naturally stable. Kestrel relies on the open-source ArduPilot autopilot instead, with separate control surfaces for pitch, roll and yaw.</p>
     <div class="model">
       <img src="images/aircraft.jpg" width="1800" height="1400" alt="Photo of the research aircraft with six numbered features">
       <span class="pin" style="left:50%;top:48%">1</span>
@@ -358,10 +359,10 @@
 
     <h3 class="sub">Built and launched</h3>
     <div class="shots">
-      <figure><img src="images/cnc.jpg" loading="lazy" alt="A foam wing half being milled on a CNC machine"><figcaption>Milling a wing half from foam</figcaption></figure>
-      <figure><img src="images/setup.jpg" loading="lazy" alt="The aircraft on its wooden launch rails on a grass field"><figcaption>Initial testing: on the rails, stabilizer on</figcaption></figure>
-      <figure><img src="images/rail.jpg" loading="lazy" alt="The aircraft just past the end of the launch rails"><figcaption>Initial testing: leaving the rails, stabilizer off</figcaption></figure>
-      <figure><img src="images/launch.jpg" loading="lazy" alt="The aircraft in the air during a bungee launch, with the yellow tow line below it"><figcaption>Initial testing: airborne, stabilizer on</figcaption></figure>
+      <figure><img src="images/cnc.jpg" alt="A foam wing half being milled on a CNC machine"><figcaption>Milling a wing half from foam</figcaption></figure>
+      <figure><img src="images/setup.jpg" alt="The aircraft on its wooden launch rails on a grass field"><figcaption>Initial testing: on the rails, stabilizer on</figcaption></figure>
+      <figure><img src="images/rail.jpg" alt="The aircraft just past the end of the launch rails"><figcaption>Initial testing: leaving the rails, stabilizer off</figcaption></figure>
+      <figure><img src="images/launch.jpg" alt="The aircraft in the air during a bungee launch, with the yellow tow line below it"><figcaption>Initial testing: airborne, stabilizer on</figcaption></figure>
     </div>
     <p class="note">The removable stabilizer was for tuning. The final design has no vertical tail.</p>
 
@@ -381,7 +382,7 @@
   <div class="wrap reveal">
     <span class="label">Market &amp; Business</span>
     <h2>Priced for teams that buy their own gear</h2>
-    <p class="lead">San Diego State's Ember Eye is the closest design we found, at a similar cost but with a tail. Kestrel's control software has been tested in simulated turbulence.</p>
+    <p class="lead">San Diego State's Ember Eye is the closest design we found, at a similar cost, but it relies on a tail. Kestrel lets the autopilot do that job, leaving fewer parts to carry and break. In simulated turbulence, flying at neutral balance cut elevator activity by 65–72% compared with our most stable setting.</p>
     <div class="scroll"><table class="grid-table">
       <thead><tr><th></th><th class="us">Kestrel SAR (planned)</th><th>SDSU Ember Eye</th><th>Autel EVO Lite 640T</th></tr></thead>
       <tbody>
@@ -400,6 +401,7 @@
     <p class="lead" style="margin-top:24px">"[What the volunteer said about Kestrel or about the drones they have now.]"</p>
     <p class="note">[Name, role, team], quoted with permission.</p>
     -->
+    <p style="margin-top:28px"><a class="btn red" href="mailto:brsaero42@gmail.com?subject=Kestrel%20trial%20request">Request a trial</a></p>
     <div class="stats" style="margin-top:40px">
       <div class="stat"><div class="num">1,917</div><p>U.S. search and rescue organizations</p></div>
       <div class="stat"><div class="num">18,873</div><p>All-volunteer U.S. fire departments</p></div>
@@ -421,6 +423,9 @@
     <span class="label">Team</span>
     <h2>BRS Aerospace</h2>
     <p class="lead">Mamaroneck High School &amp; Greenwich High School, NY &amp; CT</p>
+    <!-- TEAM PHOTO: save the photo as images/team.jpg, then delete this line and the closing line below to show it
+    <figure style="margin-top:40px;max-width:900px"><img src="images/team.jpg" alt="The BRS Aerospace team with the Kestrel research aircraft" style="width:100%;display:block;border:1px solid var(--line)"><figcaption class="note">[Names, left to right]</figcaption></figure>
+    -->
     <div class="team">
       <div class="member"><div class="role">CEO</div><h3>Ethan Bregman</h3><p>Designed, built and tested Kestrel.</p></div>
       <div class="member"><div class="role">CFO</div><h3>Nate Rotem</h3><p>Leads pricing, costs and funding.</p></div>
@@ -454,9 +459,6 @@
     v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${VIDEO_ID}" title="Kestrel innovation video" allowfullscreen></iframe>`;
     b.href = '#video'; b.textContent = 'Watch Video';
   }
-  // Fade sections in as they scroll into view
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .05 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 </script>
 </body>
 </html>
