@@ -41,6 +41,7 @@
   nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 80px; }
   .logo { font-family: var(--head); font-weight: 700; font-size: 1.6rem; letter-spacing: .2em; }
   .logo span { color: var(--red); }
+  @media (max-width: 520px) { .logo { font-size: 1.15rem; letter-spacing: .14em; } }
   nav ul { list-style: none; display: flex; gap: 28px; }
   .menu { display: none; background: none; border: 1px solid #555; color: #fff; font: 600 1rem var(--head); letter-spacing: .1em; text-transform: uppercase; padding: 8px 16px; cursor: pointer; }
   a:focus-visible, button:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
@@ -68,7 +69,7 @@
     mask-composite: intersect; }
   .hero .bg::after { background: linear-gradient(to top, rgba(0,0,0,1) 0%, rgba(0,0,0,.1) 40%, rgba(0,0,0,0) 70%, rgba(0,0,0,.5) 100%), radial-gradient(ellipse at center, transparent 45%, rgba(0,0,0,.7) 100%); }
   @media (min-aspect-ratio: 4/3) { .hero .bg { --fx: .94; --fy: .5; } }
-  @media (max-aspect-ratio: 3/4) { .hero .bg { --fy: .03; } }
+  @media (max-aspect-ratio: 3/4) { .hero .bg { --fy: 0; } }
   .sar .bg { background: #111 url('images/sar.jpg') 70% 35% / cover no-repeat; }
   .sar .bg::after { background: linear-gradient(to top, rgba(0,0,0,.95) 0%, rgba(0,0,0,.45) 40%, rgba(0,0,0,.05) 70%, rgba(0,0,0,.35) 100%); }
   .sar { min-height: 56vh; }
@@ -215,7 +216,7 @@
 
 <nav id="nav">
   <div class="wrap">
-    <a href="#" class="logo">BRS<span>.</span>AERO</a>
+    <a href="#" class="logo">BRS<span>.</span>AEROSPACE</a>
     <button class="menu" aria-expanded="false" aria-controls="menu">Menu</button>
     <ul id="menu">
       <li><a href="#mission">Mission</a></li>
@@ -234,7 +235,7 @@
   <div class="wrap reveal">
     <span class="label">Conrad Challenge 2026–2027</span>
     <h1>Kestrel</h1>
-    <p>A tailless search and rescue aircraft that lets software do the work of a tail. Designed for 1.5 hours in the air at $1,250.</p>
+    <p>A tailless search and rescue aircraft that lets software do the work of a tail. Projected to fly for 1.5 hours, at $1,250.</p>
     <div class="btns">
       <a href="#sar" class="btn red">Explore</a>
       <a href="#research" class="btn" id="hero2">See the Proof</a>
@@ -366,8 +367,17 @@
     <div class="scroll"><table class="grid-table" style="margin-top:0">
       <tbody>
         <tr><td class="us">Done</td><td>Airframe built. Autopilot flights with the stabilizer on. Tailless design tested in the simulator.</td></tr>
-        <tr><td class="us">Next</td><td>Fit the cameras and battery, then measure real flight time.</td></tr>
-        <tr><td class="us">Then</td><td>Club and farm trials, followed by a volunteer rescue team.</td></tr>
+        <tr><td class="us">Next</td><td>By June 2027: fit the cameras and battery, then measure real flight time.</td></tr>
+        <tr><td class="us">Then</td><td>Summer 2027: club and farm trials, followed by a volunteer rescue team.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 class="sub">Risks</h3>
+    <div class="scroll"><table class="grid-table" style="margin-top:0">
+      <tbody>
+        <tr><td class="us">Flight time</td><td>Still an estimate. We measure it before any sale.</td></tr>
+        <tr><td class="us">Tailless flight</td><td>Tested in the simulator only. Real tailless flights come before any trial.</td></tr>
+        <tr><td class="us">Video link</td><td>The analog link needs a radio license. A license-free digital link is the fallback.</td></tr>
       </tbody>
     </table></div>
   </div>
@@ -378,14 +388,14 @@
   <div class="wrap reveal">
     <span class="label">Market &amp; Business</span>
     <h2>Priced for teams that buy their own gear</h2>
-    <p class="lead">Kestrel is designed around how volunteer teams work: long searches, gear carried in on foot, rough air and tight budgets.</p>
+    <p class="lead">Fixed-wing drones with thermal cameras already fly for 90 minutes or more, but they cost tens of thousands of dollars. Kestrel is designed to match their flight time for $1,250.</p>
     <div class="scroll"><table class="grid-table">
-      <thead><tr><th></th><th class="us">Kestrel SAR (planned)</th><th>Thermal quadcopter</th><th>Tailed fixed wing</th><th>Stable flying wing</th></tr></thead>
+      <thead><tr><th></th><th class="us">Kestrel SAR (planned)</th><th>AgEagle eBee X</th><th>Autel Dragonfish Standard</th></tr></thead>
       <tbody>
-        <tr><th>Long searches</th><td class="us">Designed for 1.5–2 h (estimate)</td><td>Under an hour per battery</td><td>Long flight time</td><td>Long flight time</td></tr>
-        <tr><th>Carried in on foot</th><td class="us">Fits in an open backpack, no tail</td><td>Folds small</td><td>Tail adds bulk and parts to break</td><td>Compact, no tail</td></tr>
-        <tr><th>Rough air</th><td class="us">Least control effort (simulated)</td><td>–</td><td>–</td><td>About three times the control effort (our simulation)</td></tr>
-        <tr><th>Volunteer budget</th><td class="us">$1,250, ready to fly</td><td>Thermal models cost thousands</td><td>Mostly hobby kits to build yourself</td><td>Mostly hobby kits to build yourself</td></tr>
+        <tr><th>Price</th><td class="us">$1,250</td><td>About $22,000</td><td>$112,750 with thermal camera</td></tr>
+        <tr><th>Flight time</th><td class="us">1.5–2 h (estimate)</td><td>Up to 90 min</td><td>Up to 120 min</td></tr>
+        <tr><th>Design</th><td class="us">Tailless flying wing</td><td>Flying wing</td><td>Tilt-rotor, takes off vertically</td></tr>
+        <tr><th>Thermal camera</th><td class="us">256×192, included</td><td>Optional payload</td><td>Included in this price</td></tr>
       </tbody>
     </table></div>
     <p class="note">The closest project we found is San Diego State's Ember Eye, a tailed student design that is not for sale. <a href="sources.html">See sources</a>.</p>
@@ -404,11 +414,11 @@
     </div>
 
     <h3 class="sub">The numbers</h3>
-    <p class="lead" style="margin-top:16px">Each aircraft sells for $1,250 and uses about $845 in parts, leaving $405. Our first-year target is 50 aircraft, about $20,000 after parts.</p>
+    <p class="lead" style="margin-top:16px">Each aircraft sells for $1,250 and uses about $845 in parts, leaving $405. Our first-year target is 50 aircraft, about $20,000 after parts. The equipment pays for itself after about 12 sales.</p>
     <p class="lead" style="margin-top:16px">We are seeking $15,000 from grants and sponsors: about $4,650 for a CNC router and two 3D printers, $8,450 in parts for the first 10 aircraft, and $1,900 for spares, shipping and marketing.</p>
 
     <h3 class="sub">What comes next</h3>
-    <p class="lead" style="margin-top:16px">Our simulator and tuning files stay private, and a provisional patent application is next. Then comes Shearwater, a more efficient blended-wing version that takes off and lands vertically.</p>
+    <p class="lead" style="margin-top:16px">Our simulator and tuning files stay private, and we are preparing to file a provisional patent application. Then comes Shearwater, a more efficient blended-wing version that takes off and lands vertically.</p>
   </div>
 </section>
 
@@ -432,7 +442,7 @@
 
 <footer id="contact">
   <div class="wrap">
-    <a href="#" class="logo">BRS<span>.</span>AERO</a>
+    <a href="#" class="logo">BRS<span>.</span>AEROSPACE</a>
     <p><a href="mailto:brsaero42@gmail.com">brsaero42@gmail.com</a> · <a href="sources.html" style="text-decoration:underline">Sources</a> · Conrad Challenge 2026–2027</p>
   </div>
 </footer>
